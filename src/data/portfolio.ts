@@ -20,6 +20,7 @@ export const profile = {
   availability: 'Disponible — CDI & missions freelance',
   email: 'guillaumechiron4@gmail.com',
   cv: '/cv/Guillaume-Chiron-CV.pdf',
+  sourceCode: 'https://github.com/GuillaumeChiron/Portfolio-_-Guillaume-CHIRON',
 }
 
 /** Fenêtre de code du hero (classe Python) */
