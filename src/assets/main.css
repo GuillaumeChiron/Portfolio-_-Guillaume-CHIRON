@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+/* Design tokens : utilisables en classes Tailwind (bg-surface, text-muted, text-accent…) */
+@theme {
+  /* Polices auto-hébergées via Fontsource (importées dans main.ts) */
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  --color-ink: #111113; /* fond de page */
+  --color-surface: #18181b; /* cartes */
+  --color-chip: #232327; /* tags */
+  --color-line: #27272a; /* bordures */
+  --color-line-soft: #222225; /* bordures de l'en-tête et du pied de page */
+  --color-bezel: #2a2a2e; /* contour du téléphone (captures mobiles) */
+  --color-line-strong: #3a3a3f;
+  --color-text: #ededef;
+  --color-soft: #d4d4d8;
+  --color-muted: #a6a6ad;
+  --color-faint: #8e8e96;
+  --color-string: #c8c3b4; /* chaînes dans le bloc de code */
+  --color-accent: #5bbf8a;
+  --color-accent-bg: #15201a;
+}
+
+/* Conteneur commun à toutes les sections : centré, 1200px max, marges latérales */
+@utility container-page {
+  margin-inline: auto;
+  max-width: 1200px;
+  padding-inline: --spacing(6);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark; /* barres de défilement et éléments natifs en sombre */
+  }
+
+  body {
+    @apply bg-ink font-sans text-text antialiased;
+  }
+
+  section[id] {
+    scroll-margin-top: 24px;
+  }
+
+  a {
+    @apply text-soft transition-colors hover:text-white;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
