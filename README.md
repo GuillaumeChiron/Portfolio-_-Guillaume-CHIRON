@@ -11,9 +11,7 @@ avec une attention particulière à l'architecture logicielle et à la qualité 
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<!-- TODO après le déploiement Vercel : remplacer par le lien du site -->
-
-**Site en ligne :** _bientôt disponible_ · [LinkedIn](https://www.linkedin.com/in/guillaume-chiron-a308a7256/) · [GitHub](https://github.com/GuillaumeChiron)
+**Site en ligne :** [portfolio-guillaume-chiron.vercel.app](https://portfolio-guillaume-chiron.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/guillaume-chiron-a308a7256/) · [GitHub](https://github.com/GuillaumeChiron)
 
 ![Aperçu du portfolio](public/images/og-image.png)
 
